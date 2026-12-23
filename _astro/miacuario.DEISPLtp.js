@@ -1,0 +1,1 @@
+var e=`fm-acuario`;function t(){try{let t=JSON.parse(localStorage.getItem(e)??`null`);return t&&t.l>0&&t.v>0?t:null}catch{return null}}function n(t){try{t?localStorage.setItem(e,JSON.stringify(t)):localStorage.removeItem(e)}catch{}document.dispatchEvent(new CustomEvent(`miacuario`))}var r=(e,t,n)=>Math.round(e*t*n/1e3);export{r as n,t as r,n as t};
